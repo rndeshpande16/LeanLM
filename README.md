@@ -1,4 +1,4 @@
-# [Project Name]
+# LeanLM
 
 A decoder-only Transformer implemented from scratch in PyTorch, with a focus on
 understanding and measuring inference efficiency. Built by a team of three
